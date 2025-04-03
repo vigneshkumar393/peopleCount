@@ -1,0 +1,12 @@
+ 
+# Ignore compiled files
+*.class
+bin/
+target/
+
+# Ignore IDE settings
+.idea/
+*.iml
+
+# Ignore logs
+*.log

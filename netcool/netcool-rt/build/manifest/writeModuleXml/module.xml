@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module name="netcool-rt" bajaVersion="0" vendor="shloklabs" vendorVersion="1.0" description="" preferredSymbol="nc" nre="true" autoload="true" installable="true" buildMillis="%%BUILD_MILLIS%%" buildHost="SHKTPVMUI017" moduleName="netcool" runtimeProfile="rt">
+ <dependencies>
+  <dependency name="alarm-rt" vendor="Tridium" vendorVersion="4.14"/>
+  <dependency name="baja" vendor="Tridium" vendorVersion="4.14"/>
+  <dependency name="bql-rt" vendor="Tridium" vendorVersion="4.14"/>
+  <dependency name="control-rt" vendor="Tridium" vendorVersion="4.14"/>
+  <dependency name="driver-rt" vendor="Tridium" vendorVersion="4.14"/>
+  <dependency name="ndriver-rt" vendor="Tridium" vendorVersion="4.14"/>
+ </dependencies>
+ <dirs/>
+ <installation/>
+ <types>
+  <type class="com.shloklabs.netcool.BNetcoolDevice" name="NetcoolDevice"/>
+  <type class="com.shloklabs.netcool.BNetcoolDeviceFolder" name="NetcoolDeviceFolder"/>
+  <type class="com.shloklabs.netcool.BNetcoolNetwork" name="NetcoolNetwork"/>
+  <type class="com.shloklabs.netcool.BSNGroup" name="SNGroup"/>
+  <type class="com.shloklabs.netcool.point.BNetcoolPointDeviceExt" name="NetcoolPointDeviceExt"/>
+  <type class="com.shloklabs.netcool.point.BNetcoolPointFolder" name="NetcoolPointFolder"/>
+  <type class="com.shloklabs.netcool.point.BNetcoolProxyExt" name="NetcoolProxyExt"/>
+  <type class="com.shloklabs.netcool.point.BNetcoolPointDiscoveryLeaf" name="NetcoolPointDiscoveryLeaf"/>
+  <type class="com.shloklabs.netcool.point.BNetcoolPointDiscoveryPreferences" name="NetcoolPointDiscoveryPreferences"/>
+ </types>
+ <permissions>
+  <niagara-permission-groups type="all"/>
+  <niagara-permission-groups type="workbench"/>
+  <niagara-permission-groups type="station">
+   <req-permission>
+    <name>NETWORK_COMMUNICATION</name>
+    <purposeKey>Outside access for Driver</purposeKey>
+    <parameters>
+     <parameter name="hosts" value="*"/>
+     <parameter name="ports" value="*"/>
+     <parameter name="type" value="all"/>
+    </parameters>
+   </req-permission>
+   <req-permission>
+    <name>KEY_STORE</name>
+    <purposeKey>keyStore.purpose</purposeKey>
+    <parameters>
+     <parameter name="keystores" value="*"/>
+     <parameter name="actions" value="read"/>
+    </parameters>
+   </req-permission>
+   <req-permission>
+    <name>KEY_STORE</name>
+    <purposeKey>keyStore.purpose</purposeKey>
+    <parameters>
+     <parameter name="keystores" value="*"/>
+     <parameter name="actions" value="write"/>
+    </parameters>
+   </req-permission>
+  </niagara-permission-groups>
+ </permissions>
+</module>

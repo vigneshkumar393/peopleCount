@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bajaObjectGraph version="1.0">
+  <p m="b=baja" t="b:UnrestrictedFolder">
+   <p n="NetcoolGroup" m="x=netcool" t="x:SNGroup"/>
+   <p n="NetcoolNetwork" m="x=netcool" t="x:NetcoolNetwork"/>
+  </p>
+</bajaObjectGraph>
