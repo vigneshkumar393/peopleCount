@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module name="peopleCount-rtTest" bajaVersion="0" vendor="shloklabs" vendorVersion="1.0" description="Tests for module peopleCount-rt" preferredSymbol="nc" nre="true" autoload="true" installable="true" buildMillis="%%BUILD_MILLIS%%" buildHost="SHKTPVMUI017" moduleName="peopleCountTest" runtimeProfile="rt">
+ <dependencies>
+  <dependency name="alarm-rt" vendor="Tridium" vendorVersion="4.15"/>
+  <dependency name="baja" vendor="Tridium" vendorVersion="4.15"/>
+  <dependency name="bql-rt" vendor="Tridium" vendorVersion="4.15"/>
+  <dependency name="control-rt" vendor="Tridium" vendorVersion="4.15"/>
+  <dependency name="driver-rt" vendor="Tridium" vendorVersion="4.15"/>
+  <dependency name="ndriver-rt" vendor="Tridium" vendorVersion="4.15"/>
+  <dependency name="test-wb" vendor="Tridium" vendorVersion="4.15"/>
+  <dependency name="peopleCount-rt" vendor="shloklabs" vendorVersion="1.0"/>
+ </dependencies>
+ <dirs/>
+ <installation/>
+</module>

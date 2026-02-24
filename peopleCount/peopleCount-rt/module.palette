@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bajaObjectGraph version="1.0">
+  <p m="b=baja" t="b:UnrestrictedFolder">
+   <p n="PeopleCountGroup" m="x=peopleCount" t="x:SNGroup"/>
+   <p n="PeopleCountNetwork" m="x=peopleCount" t="x:PeopleCountNetwork"/>
+  </p>
+</bajaObjectGraph>

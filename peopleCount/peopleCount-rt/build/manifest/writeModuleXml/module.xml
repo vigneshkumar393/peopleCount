@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module name="peopleCount-rt" bajaVersion="0" vendor="shloklabs" vendorVersion="1.0" description="" preferredSymbol="nc" nre="true" autoload="true" installable="true" buildMillis="%%BUILD_MILLIS%%" buildHost="SHKTPVMUI017" moduleName="peopleCount" runtimeProfile="rt">
+ <dependencies>
+  <dependency name="alarm-rt" vendor="Tridium" vendorVersion="4.15"/>
+  <dependency name="baja" vendor="Tridium" vendorVersion="4.15"/>
+  <dependency name="bql-rt" vendor="Tridium" vendorVersion="4.15"/>
+  <dependency name="control-rt" vendor="Tridium" vendorVersion="4.15"/>
+  <dependency name="driver-rt" vendor="Tridium" vendorVersion="4.15"/>
+  <dependency name="ndriver-rt" vendor="Tridium" vendorVersion="4.15"/>
+ </dependencies>
+ <dirs/>
+ <installation/>
+ <types>
+  <type class="com.shloklabs.peopleCount.point.BPeopleCountProxyExt" name="PeopleCountProxyExt"/>
+  <type class="com.shloklabs.peopleCount.point.BPeopleCountPointDeviceExt" name="PeopleCountPointDeviceExt"/>
+  <type class="com.shloklabs.peopleCount.point.BPeopleCountPointDiscoveryLeaf" name="PeopleCountPointDiscoveryLeaf"/>
+  <type class="com.shloklabs.peopleCount.point.BPeopleCountPointDiscoveryPreferences" name="PeopleCountPointDiscoveryPreferences"/>
+  <type class="com.shloklabs.peopleCount.point.BPeopleCountPointFolder" name="PeopleCountPointFolder"/>
+  <type class="com.shloklabs.peopleCount.BPeopleCountDevice" name="PeopleCountDevice"/>
+  <type class="com.shloklabs.peopleCount.BPeopleCountDeviceFolder" name="PeopleCountDeviceFolder"/>
+  <type class="com.shloklabs.peopleCount.BSNGroup" name="SNGroup"/>
+  <type class="com.shloklabs.peopleCount.BPeopleCountlNetwork" name="PeopleCountlNetwork"/>
+ </types>
+ <permissions>
+  <niagara-permission-groups type="all"/>
+  <niagara-permission-groups type="workbench"/>
+  <niagara-permission-groups type="station">
+   <req-permission>
+    <name>NETWORK_COMMUNICATION</name>
+    <purposeKey>Outside access for Driver</purposeKey>
+    <parameters>
+     <parameter name="hosts" value="*"/>
+     <parameter name="ports" value="*"/>
+     <parameter name="type" value="all"/>
+    </parameters>
+   </req-permission>
+   <req-permission>
+    <name>KEY_STORE</name>
+    <purposeKey>keyStore.purpose</purposeKey>
+    <parameters>
+     <parameter name="keystores" value="*"/>
+     <parameter name="actions" value="read"/>
+    </parameters>
+   </req-permission>
+   <req-permission>
+    <name>KEY_STORE</name>
+    <purposeKey>keyStore.purpose</purposeKey>
+    <parameters>
+     <parameter name="keystores" value="*"/>
+     <parameter name="actions" value="write"/>
+    </parameters>
+   </req-permission>
+  </niagara-permission-groups>
+ </permissions>
+</module>

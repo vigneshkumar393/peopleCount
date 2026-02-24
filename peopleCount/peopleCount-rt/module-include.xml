@@ -1,0 +1,13 @@
+<types>
+  <!--com.shloklabs.peopleCount.point-->
+  <type class="com.shloklabs.peopleCount.point.BPeopleCountProxyExt" name="PeopleCountProxyExt"/>
+  <type class="com.shloklabs.peopleCount.point.BPeopleCountPointDeviceExt" name="PeopleCountPointDeviceExt"/>
+  <type class="com.shloklabs.peopleCount.point.BPeopleCountPointDiscoveryLeaf" name="PeopleCountPointDiscoveryLeaf"/>
+  <type class="com.shloklabs.peopleCount.point.BPeopleCountPointDiscoveryPreferences" name="PeopleCountPointDiscoveryPreferences"/>
+  <type class="com.shloklabs.peopleCount.point.BPeopleCountPointFolder" name="PeopleCountPointFolder"/>
+  <!--com.shloklabs.peopleCount-->
+  <type class="com.shloklabs.peopleCount.BPeopleCountDevice" name="PeopleCountDevice"/>
+  <type class="com.shloklabs.peopleCount.BPeopleCountDeviceFolder" name="PeopleCountDeviceFolder"/>
+  <type class="com.shloklabs.peopleCount.BSNGroup" name="SNGroup"/>
+  <type class="com.shloklabs.peopleCount.BPeopleCountlNetwork" name="PeopleCountlNetwork"/>
+</types>
